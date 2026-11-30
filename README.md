@@ -2,6 +2,8 @@
 
 A desktop app that predicts the Air Quality Index (AQI) of five Indian cities (Delhi, Mumbai, Chennai, Kolkata, Bangalore) from six pollutant readings, using four machine learning models.
 
+![Pan-India AQI Forecaster App](app.png)
+
 ## How to run
 
 Requires Python 3.9 or newer. Tkinter, used for the window, comes with Python.
