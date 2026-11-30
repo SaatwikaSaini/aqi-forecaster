@@ -2,7 +2,7 @@
 
 A small desktop app that estimates the **Air Quality Index (AQI)** of five Indian cities (Delhi, Mumbai, Chennai, Kolkata and Bangalore) from six pollutant readings. Four machine learning models are trained on real Central Pollution Control Board (CPCB) data from 2015 to 2020.
 
-The interface is a plain Windows 95-style window built with Tkinter, which ships with Python, so nothing beyond the usual data science libraries is needed.
+The interface is built with Tkinter, which ships with Python, so nothing beyond the usual data science libraries is needed.
 
 ![AQI Forecaster showing Delhi's live readings](screenshots/app_delhi_live.png)
 
